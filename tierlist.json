@@ -1,0 +1,47 @@
+[
+    {
+        "name": "S",
+        "languages": [
+            { "name": "Zig", "icon": "zig.svg" },
+            { "name": "Lua", "icon": "lua.svg" }
+        ]
+    },
+    {
+        "name": "A",
+        "languages": [
+            { "name": "C", "icon": "c.svg" },
+            { "name": "Python", "icon": "python.svg" },
+            { "name": "CSS", "icon": "css.svg" }
+        ]
+    },
+    {
+        "name": "B",
+        "languages": [
+            { "name": "C++", "icon": "cpp.svg" },
+            { "name": "Rust", "icon": "rust.svg" },
+            { "name": "Bash", "icon": "bash.svg" }
+        ]
+    },
+    {
+        "name": "C",
+        "languages": [
+            { "name": "HTML", "icon": "html.svg" },
+            { "name": "PHP", "icon": "php.svg" },
+            { "name": "SQL", "icon": "sql.svg" }
+        ]
+    },
+    {
+        "name": "D",
+        "languages": [
+            { "name": "C#", "icon": "csharp.svg" },
+            { "name": "Java", "icon": "java.svg" },
+            { "name": "PowerShell", "icon": "ps.svg" }
+        ]
+    },
+    {
+        "name": "F",
+        "languages": [
+            { "name": "JavaScript", "icon": "js.svg" }
+        ]
+    }
+]
